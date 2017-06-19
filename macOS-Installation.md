@@ -1,10 +1,8 @@
 ## Introduction
 
-While Warrick was neither developed nor tested on iOS systems, many users have requested assistance with iOS installations. Peter Bending recently provided a detailed instruction set on how to install Warrick on iOS systems to remedy the lack of support in this area.
+While Warrick was neither developed nor tested on macOS, many users have requested assistance with macOS installation. This procedure will assist you in installing warrick on macOS.
 
-## Details
-
-Follow this and you will install warrick under OSX and it will work:
+## Instructions
 
 1. Install [Xcode developer tools](https://developer.apple.com/xcode/)
 2. Download and unpack or un-zip warrick to the "/" directory.
