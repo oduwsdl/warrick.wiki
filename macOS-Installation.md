@@ -1,6 +1,6 @@
 ## Introduction
 
-While Warrick was neither developed nor tested on macOS, many users have requested assistance with macOS installation. This procedure will assist you in installing warrick on macOS.
+While Warrick was neither developed nor tested on macOS, many users have requested assistance with macOS installation. This procedure will assist you in installing Warrick on macOS.
 
 ## Instructions
 
